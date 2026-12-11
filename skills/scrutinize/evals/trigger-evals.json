@@ -1,0 +1,12 @@
+[
+  {"query": "/scrutinize", "should_trigger": true},
+  {"query": "can you give me a second opinion on PR #482? it adds a redis cache in front of the user lookup in src/users/service.ts and I'm not sure we even need it", "should_trigger": true},
+  {"query": "poke holes in this plan before I start: docs/migration-plan.md, we want to move the cron jobs from the monolith into a separate worker service", "should_trigger": true},
+  {"query": "sanity check my branch feat/retry-queue for me, is a whole new retry queue the right approach or is there something simpler", "should_trigger": true},
+  {"query": "look at this from an outsider's view. I added a config flag + factory + 2 strategy classes just to switch between csv and json export. overkill?", "should_trigger": true},
+  {"query": "review this", "should_trigger": false},
+  {"query": "code review my diff pls, looking for bugs mostly", "should_trigger": false},
+  {"query": "/code-review high 482", "should_trigger": false},
+  {"query": "fix the failing test in tests/test_billing.py, the rounding assertion on line 88 is off by one cent", "should_trigger": false},
+  {"query": "audit the whole repo and tell me what I can delete", "should_trigger": false}
+]

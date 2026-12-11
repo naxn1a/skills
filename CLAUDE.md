@@ -1,0 +1,30 @@
+# CLAUDE.md
+
+## Repo shape
+
+- Claude Code plugin. Each skill is a folder under `skills/`. Plugin manifests live in `.claude-plugin/`.
+- Discover current skills and files by listing directories. Do not rely on memory or this file for names.
+
+## Skill conventions
+
+- Write all skill content and docs in English.
+- Every skill folder has `SKILL.md` (instructions for Claude) and `README.md` (description for humans). Add `references/`, `assets/`, `scripts/`, or `evals/` only when needed.
+- Keep `SKILL.md` lean. Move long templates or reference material into `references/` and point to it.
+- Each skill's description states exactly when it triggers. Keep it narrow if the skill should run only on direct invocation.
+- When editing a skill, keep its core rules intact. Do not weaken constraints the skill exists to enforce.
+
+## Docs sync
+
+- Root `README.md` only lists skills: name, link to the skill's `README.md`, one line. Explain skills in their own `README.md`, not the root. The "Other installed plugins and skills" section is the one exception: it lists third-party plugins used alongside this one.
+- After adding, removing, or changing a skill, update in the same change:
+  1. That skill's `README.md`
+  2. The skill list in root `README.md`
+  3. Manifest descriptions in `.claude-plugin/` if they mention the skill list
+
+## Working efficiently
+
+- Read the files a change touches before editing. Search before creating: reuse existing structure and patterns.
+- Make the smallest change that fully solves the task. Do not add files, fields, or sections nobody asked for.
+- Validate what you can after edits (JSON parses, paths in links exist).
+- Do not invent facts, URLs, or versions. Verify, or say it is unverified.
+- Report what changed, what was not checked, and any risk.

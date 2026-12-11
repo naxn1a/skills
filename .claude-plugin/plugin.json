@@ -1,0 +1,10 @@
+{
+  "name": "pskills",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Personal Claude Code skills. Includes scrutinize: an outsider-perspective end-to-end review of a plan, PR, or code change.",
+  "author": {
+    "name": "naxn1a"
+  },
+  "keywords": ["skills", "scrutinize", "review"]
+}

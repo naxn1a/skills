@@ -1,0 +1,13 @@
+{
+  "name": "pskills",
+  "owner": {
+    "name": "naxn1a"
+  },
+  "description": "Marketplace for the pskills Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "pskills",
+      "source": "./"
+    }
+  ]
+}
