@@ -4,9 +4,10 @@
 set -u
 
 plugins=(
-  "forrestchang/andrej-karpathy-skills andrej-karpathy-skills@karpathy-skills"
+  # "forrestchang/andrej-karpathy-skills andrej-karpathy-skills@karpathy-skills"
   "JuliusBrussee/caveman caveman@caveman"
   "blader/humanizer humanizer@humanizer"
+  "pbakaus/impeccable impeccable@impeccable"
   "DietrichGebert/ponytail ponytail@ponytail"
 )
 

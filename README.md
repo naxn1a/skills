@@ -42,7 +42,9 @@ Third-party plugins and skills used alongside this one. Not part of this repo.
 
 | Plugin | Source | Description |
 |--------|--------|-------------|
+| `claude-security@claude-plugins-official` | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-security) | Agents that hunt for exploitable vulnerabilities, verify findings, and propose patches; also threat models, scanner triage, and a PR review GitHub Action |
 | `commit-commands@claude-plugins-official` | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/commit-commands) | Git commands to commit, push, and open a PR |
+| `frontend-design@claude-plugins-official` | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/frontend-design) | Distinctive, intentional visual design for new or reshaped UI that avoids templated AI defaults |
 | `security-guidance@claude-plugins-official` | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/security-guidance) | Security warnings on edits and review of diffs and commits for common vulnerabilities |
 | `skill-creator@claude-plugins-official` | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/skill-creator) | Create, edit, eval, and benchmark skills |
 
@@ -53,7 +55,7 @@ Listed in this repo's `.claude-plugin/marketplace.json`. Each is pulled from a f
 | Plugin | Source | Description |
 |--------|--------|-------------|
 | `cursor-team-kit@pskills` | [cursor/plugins: cursor-team-kit](https://github.com/cursor/plugins/tree/main/cursor-team-kit) | Cursor's CI, code review, shipping, control-cli/control-ui, and verification workflows |
-| `pstack@pskills` | [cursor/plugins: harness/pstack/claude-code](https://github.com/cursor/plugins/tree/main/harness/pstack/claude-code) | Configurable per-role models and subagents (`poteto-agent`, `comment-sicko`) |
+| `pstack@pskills` | [cursor/plugins: harness/pstack/claude-code](https://github.com/cursor/plugins/tree/main/harness/pstack/claude-code) | /pstack:poteto-mode router: picks a playbook, plans tasks, delegates to per-role models, and verifies before reporting. 60 skills, ~3.6k always-on tokens, so it ships disabled; enable for large multi-step work. |
 
 ### Community
 
@@ -70,4 +72,5 @@ The script needs the `claude` CLI. It adds each marketplace, installs each plugi
 | `andrej-karpathy-skills@karpathy-skills` | [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) | Guidelines to reduce common LLM coding mistakes |
 | `caveman@caveman` | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | Terse caveman voice to cut output tokens, plus commit, review, and compress skills |
 | `humanizer@humanizer` | [blader/humanizer](https://github.com/blader/humanizer) | Rewrite AI-sounding prose without changing meaning |
+| `impeccable@impeccable` | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Design commands to shape, critique, audit, and polish frontends (`/impeccable polish`, `/impeccable audit`, ...) |
 | `ponytail@ponytail` | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Lazy senior dev mode: smallest complete change, plus review, audit, and debt-ledger skills |
