@@ -15,7 +15,7 @@
 
 ## Docs sync
 
-- Root `README.md` only lists skills: name, link to the skill's `README.md`, one line. Explain skills in their own `README.md`, not the root. The "Other installed plugins and skills" section is the one exception: it lists third-party plugins used alongside this one.
+- Root `README.md` only lists skills: name, link to the skill's `README.md`, one line. Explain skills in their own `README.md`, not the root. The "Other installed plugins and skills" section is the one exception: it lists third-party plugins used alongside this one. Keep its Community table in sync with the list in `scripts/install-plugins.sh`.
 - After adding, removing, or changing a skill, update in the same change:
   1. That skill's `README.md`
   2. The skill list in root `README.md`

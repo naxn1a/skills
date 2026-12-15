@@ -22,3 +22,7 @@ It does not trigger on a plain "review this" or "code review". Those go to bug-f
 ## Evals
 
 `evals/trigger-evals.json` holds prompts that should and should not trigger the skill. Run it after changing the description, with `skill-creator`'s `scripts/run_eval.py --eval-set evals/trigger-evals.json --skill-path skills/scrutinize`.
+
+## Credits
+
+Based on the original skill from [thananon/9arm-skills](https://github.com/thananon/9arm-skills).

@@ -3,11 +3,32 @@
   "owner": {
     "name": "naxn1a"
   },
-  "description": "Marketplace for the pskills Claude Code plugin.",
+  "description": "Personal Claude Code marketplace: the pskills plugin, plus cursor-team-kit and pstack from cursor/plugins.",
   "plugins": [
     {
       "name": "pskills",
       "source": "./"
+    },
+    {
+      "name": "cursor-team-kit",
+      "description": "Cursor's CI, code review, shipping, control-cli/control-ui and verification workflows",
+      "author": {
+        "name": "Cursor"
+      },
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/cursor/plugins.git",
+        "path": "cursor-team-kit"
+      }
+    },
+    {
+      "name": "pstack",
+      "description": "pstack (Claude Code build) by Lauren Tan",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/cursor/plugins.git",
+        "path": "harness/pstack/claude-code"
+      }
     }
   ]
 }
