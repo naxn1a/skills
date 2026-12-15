@@ -1,13 +1,31 @@
 #!/usr/bin/env bash
 # Install the third-party plugins listed in README.md ("Other installed plugins and skills" > "Community").
 # Keep this list in sync with that table.
+#
+# Usage: install-plugins.sh <profile>
+#   <profile> picks the Claude config dir (CLAUDE_CONFIG_DIR):
+#     default -> ~/.claude
+#     <name>  -> ~/.claude-<name>   (e.g. dev -> ~/.claude-dev)
 set -u
 
+if (($# < 1)) || [[ -z "$1" ]]; then
+  echo "Error: missing Claude profile." >&2
+  echo "Usage: $0 <profile>   (e.g. default, dev, work)" >&2
+  exit 1
+fi
+
+profile="$1"
+if [[ "$profile" == "default" ]]; then
+  config_dir="$HOME/.claude"
+else
+  config_dir="$HOME/.claude-$profile"
+fi
+[[ -d "$config_dir" ]] || { echo "Error: profile dir not found: $config_dir" >&2; exit 1; }
+export CLAUDE_CONFIG_DIR="$config_dir"
+echo "Using profile '$profile' ($CLAUDE_CONFIG_DIR)"
+
 plugins=(
-  # "forrestchang/andrej-karpathy-skills andrej-karpathy-skills@karpathy-skills"
   "JuliusBrussee/caveman caveman@caveman"
-  "blader/humanizer humanizer@humanizer"
-  "pbakaus/impeccable impeccable@impeccable"
   "DietrichGebert/ponytail ponytail@ponytail"
 )
 

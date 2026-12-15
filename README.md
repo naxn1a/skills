@@ -62,10 +62,12 @@ Listed in this repo's `.claude-plugin/marketplace.json`. Each is pulled from a f
 Install every plugin in this table with:
 
 ```bash
-./scripts/install-plugins.sh
+./scripts/install-plugins.sh <profile>
+
+./scripts/install-plugins.sh default # claude
 ```
 
-The script needs the `claude` CLI. It adds each marketplace, installs each plugin, and lists any plugin that failed.
+The `<profile>` argument is required and selects which Claude config directory to install into: `default` uses `~/.claude`, and any other name uses `~/.claude-<name>` (for example, `dev` uses `~/.claude-dev`). The script needs the `claude` CLI. It adds each marketplace, installs each plugin, and lists any plugin that failed.
 
 | Plugin | Source | Description |
 |--------|--------|-------------|
