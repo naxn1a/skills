@@ -1,9 +1,9 @@
 {
   "name": "pskills",
   "license": "MIT",
-  "description": "Personal Claude Code skills. Includes scrutinize: an outsider-perspective end-to-end review of a plan, PR, or code change.",
+  "description": "Personal Claude Code skills. Includes scrutinize: an outsider-perspective end-to-end review of a plan, PR, or code change; and meeting: 1:1 meetings that debate a topic to a decision and record only confirmed decisions.",
   "author": {
     "name": "naxn1a"
   },
-  "keywords": ["skills", "scrutinize", "review"]
+  "keywords": ["skills", "scrutinize", "review", "meeting", "decision"]
 }
