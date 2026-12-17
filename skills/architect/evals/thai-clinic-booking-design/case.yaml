@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: thai-clinic-booking-design
+expected_outcome: |
+  A design for a 50-branch dental clinic booking system in Thai, grounded in the stated numbers (20k users/day, 3 Node/Postgres devs, flaky on-prem HIS, PDPA), with explicit labeled assumptions, request-rate math, 2-3 options including a simple one, one recommendation with flip conditions, risks, rollout, and a design doc with a Mermaid diagram.

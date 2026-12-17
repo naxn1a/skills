@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: kafka-microservices-pushback
+expected_outcome: |
+  A focused decision brief that commits to a recommendation (most likely: not now), backed by the order-rate math and the team's operating cost, names the simpler alternative, and states the specific conditions that would make microservices/Kafka worth it. No full design doc needed.

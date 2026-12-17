@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: iot-meter-telemetry
+expected_outcome: |
+  An English design doc plus short chat note for an IoT ingestion and storage system that shows message-rate and volume math at today's and next year's fleet size, separates hot recent data from long-term billing data, compares real options and commits to one, uses only AWS services currently open to new customers, prices totals reproducibly, designs around the service limits it approaches, and explains silent-meter detection.

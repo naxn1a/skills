@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: saas-multitenant-ask-first
+expected_outcome: |
+  Because the user is available and two unanswered points (what 'full data isolation' means contractually, and the scope of the Vietnam hosting requirement) would change which tenancy model wins, the reply asks a few targeted questions with a short provisional direction instead of writing a full design doc.

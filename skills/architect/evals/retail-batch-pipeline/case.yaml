@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: retail-batch-pipeline
+expected_outcome: |
+  A Thai design for a nightly batch pipeline that shows the volume and time-window math, compares a simple option that fits the existing Microsoft 365 stack against alternatives, commits to one, prices it with labeled sources, fits a one-engineer team, handles late or missing store files, and keeps summary figures consistent with the body.

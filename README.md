@@ -22,7 +22,7 @@ Uses [`npx skills`](https://github.com/vercel-labs/skills). It copies or symlink
 npx skills add naxn1a/skills --list
 
 # Install selected skills
-npx skills add naxn1a/skills --skill scrutinize --skill meeting -a claude-code
+npx skills add naxn1a/skills --skill scrutinize --skill meeting --skill architect -a claude-code
 
 # Install all skills
 npx skills add naxn1a/skills --skill '*' -a claude-code -y
@@ -34,6 +34,7 @@ npx skills add naxn1a/skills --skill '*' -a claude-code -y
 |-------|-------------|
 | [scrutinize](skills/scrutinize/README.md) | Outsider-perspective end-to-end review of a plan, PR, or code change |
 | [meeting](skills/meeting/README.md) | 1:1 meeting that debates one topic to a decision and records only confirmed decisions in `meetings/*.md`; `/meeting end` closes it |
+| [architect](skills/architect/README.md) | Senior Solutions Architect: discovery, capacity and cost math, options compared on trade-offs, one recommendation with labeled facts and assumptions, design docs and ADRs |
 
 ## Other installed plugins and skills
 
