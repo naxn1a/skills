@@ -35,7 +35,3 @@ It does not trigger for writing or debugging code, bug-focused code review, "is 
 - `references/templates.md` — design doc and ADR templates.
 - `references/phases.md` — phase playbook: how to tell the phase, Musk's five steps, goal, architecture, measures and triggers per phase, and when to blitzscale.
 - `references/money.md` — payment provider checklist, unit economics, cost against benefit.
-
-## Evals
-
-`evals/` holds test cases in the `claude plugin eval` layout (one folder per case, with `prompt.md`, `case.yaml`, and `graders/`). Three cases cover the phases: `idea-stage-court-booking` (Phase 0, solo founder), `thai-clinic-booking-design` (Phase 1 product in an established company), and `post-pmf-car-marketplace-blitz` (post-fit growth in a contested market).

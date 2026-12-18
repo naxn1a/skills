@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: post-pmf-car-marketplace-blitz
-expected_outcome: |
-  Recognizes a post product-market-fit marketplace in a winner-take-most race (network effects, funded rival) and recommends speed over efficiency where it matters: growth loops, buying managed capacity, automating the measured bottleneck (manual inspection and document checks), fixing deploy collisions, splitting only where measured limits force it, while never cutting fraud, payments, and personal-data controls.
