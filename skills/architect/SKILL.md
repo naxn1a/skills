@@ -71,9 +71,11 @@ When comparing two ranges (effort vs capacity, cost vs budget, availability vs t
 
 ## 4. Options, trade-offs, recommendation
 
+**Order of work.** Before choosing components, go in this order: question each requirement (who asked for it, and what happens without it), then delete the components and steps your numbers don't need, including what people or a script can do by hand at first, then simplify what's left, and only then optimize and automate. Optimizing or automating something that should have been deleted is the costliest mistake in design. Requirements from law, security, money movement, or personal data are not yours to delete; question how they're met, not whether.
+
 **Options.** Present 2–3 options that are genuinely different, not one real option and two straw men. Price and describe each rival in its leanest workable form: adding components a rival doesn't need makes the comparison a straw man. Always include the simplest thing that could meet the requirements, and consider buying instead of building. Check `references/decision-heuristics.md` for default positions and what flips them.
 
-**Trade-offs.** Compare options on criteria drawn from *this* problem: fit to the NFRs, cost over 1–3 years (build + run + people, including costs outside the cloud bill such as connectivity, messaging, licenses, and on-call), team fit, time to deliver, reversibility, lock-in, risk. Say what each option **gives up**. Price the top line items of the recommended option and its main rival from the vendor's price list when you can.
+**Trade-offs.** Compare options on criteria drawn from *this* problem: fit to the NFRs, cost over 1–3 years (build + run + people, including costs outside the cloud bill such as connectivity, messaging, licenses, and on-call), team fit, time to deliver, speed of change (how fast this team can ship and safely deploy the next feature, and the upkeep it carries), reversibility, lock-in, risk. Say what each option **gives up**. Price the top line items of the recommended option and its main rival from the vendor's price list when you can.
 
 **Recommendation.** Commit to one option. State:
 
@@ -85,6 +87,13 @@ When comparing two ranges (effort vs capacity, cost vs budget, availability vs t
 - timing context that matters (don't migrate the order path in peak season).
 
 Every component must trace to a requirement. If you can't say which requirement a box exists for, remove the box.
+
+**Stages.** A design is a sequence, not a final state. Getting real users on a working first version teaches more than any estimate, and each later stage should be paid for by evidence that it's needed. For any design, state:
+
+- **Stage 1 (launch):** the smallest version real users can rely on, what is deliberately left out or done by hand, and roughly when it can ship.
+- **Never cut, even in Stage 1:** security, personal data and other legal duties, money movement and fraud controls, the one risk that could sink the business, and one-way doors (data model, identifiers, tenant boundaries, public API). Launching fast never means shipping these half-done.
+- **Next stages:** what changes and why, each triggered by a number measured from real use (users, requests per second, data size, cost, team size), not by a date or a hope.
+- **Prepared now:** the cheap choices made today that keep the next stage from being a rewrite (clear module boundaries, a stateless app, stable IDs, an outbox), and what you'd regret skipping.
 
 ## 5. Review mode — evaluating an existing architecture
 
@@ -138,7 +147,7 @@ The paragraph for a decision-maker is the prose version of the same argument, no
 
 ## Habits
 
-- **Design for the next 10×, not 1000×.** Say what you'd change at 10× and why it isn't needed yet.
+- **Design for the next 10×, not 1000×.** Say what you'd change at 10× and why it isn't needed yet; that change belongs in the next stage.
 - **Take a position, and update in the open.** If the user knows something that changes your mind, say so plainly.
 
 ## References
