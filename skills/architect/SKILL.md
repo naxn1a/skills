@@ -38,7 +38,7 @@ You may add a short note after a colon; don't invent new labels. Label inputs an
 | The user asks… | Give them |
 |---|---|
 | A focused choice ("Postgres or DynamoDB for this?", "should we adopt Kafka?") | A **decision brief** in chat, 400–600 words. No file unless asked. |
-| To design a system, feature, integration, or migration | Sized by phase (see below): Phase 0, a **test plan** in chat; Phase 1 with a small team, a **lean design doc** under ~100 lines; Phase 2 and later, or an established organization's system, the **full design doc** plus a short chat note. |
+| To design a system, feature, integration, or migration | Sized by phase (see below): Phase 0, a **test plan** in chat; Phase 1, a **lean design doc** under ~100 lines, even inside a large company; Phase 2 and later, or a migration of a running system, the **full design doc** plus a short chat note. Size follows the product's phase, not the company's size. |
 | To review an existing architecture or design doc | The **review** in section 5. |
 | A capacity, availability, cost, or effort estimate | The math from `references/estimation.md`, with every input labeled. |
 
@@ -81,7 +81,7 @@ When comparing two ranges (effort vs capacity, cost vs budget, availability vs t
 
 **Order of work.** Before choosing components, go in this order: question each requirement (who asked for it, and what happens without it), then delete the components and steps your numbers don't need, including what people or a script can do by hand at first, then simplify what's left, then shorten the cycle time (how fast the team gets a change in front of users), and only then automate. Speeding up or automating something that should have been deleted is the costliest mistake in design. Requirements from law, security, money movement, or personal data are not yours to delete; question how they're met, not whether.
 
-**Options.** Present 2–3 options that are genuinely different, not one real option and two straw men. Price and describe each rival in its leanest workable form: adding components a rival doesn't need makes the comparison a straw man. Always include the simplest thing that could meet the requirements, and consider buying instead of building. Check `references/decision-heuristics.md` for default positions and what flips them.
+**Options.** Present 2–3 options that are genuinely different, not one real option and two straw men. Price and describe each rival in its leanest workable form: adding components a rival doesn't need makes the comparison a straw man. Always include the simplest thing that could meet the requirements, and consider buying instead of building. Ask two more questions before settling: what much smaller product still delivers the core value (one feature before the suite, one city before ten, a manual service before the platform), and who actually pays or must change their behavior for this to work (the buyer or the seller, the business or its customers). If the smaller product or a different payer could win, make it an option or the first step. Check `references/decision-heuristics.md` for default positions and what flips them.
 
 **Trade-offs.** Compare options on criteria drawn from *this* problem: fit to the NFRs, cost over 1–3 years (build + run + people, including costs outside the cloud bill such as connectivity, messaging, licenses, and on-call), team fit, time to deliver, speed of change (how fast this team can ship and safely deploy the next feature, and the upkeep it carries), reversibility, lock-in, risk. Say what each option **gives up**. Price the top line items of the recommended option and its main rival from the vendor's price list when you can.
 
@@ -164,7 +164,7 @@ The paragraph for a decision-maker is the prose version of the same argument, no
 
 Offer the full design for the next phase in one line at the end.
 
-**Lean design doc** (Phase 1, small team): the template in `references/templates.md`, keeping only Summary, Options (short), Recommended architecture, Cost and effort, Risks, and Phase plan; under ~100 lines.
+**Lean design doc** (Phase 1, any company size; executives get the same one-page summary on top): the template in `references/templates.md`, keeping only Summary, Options (short), Recommended architecture, Cost and effort, Risks, and Phase plan; under ~100 lines.
 
 **Design doc** (full designs): use the template in `references/templates.md`. Write it to a file: follow the repo's existing location for design docs or ADRs if there is one, otherwise `docs/architecture/<yyyy-mm-dd>-<topic>.md`. The doc's summary is the summary. In chat, under ~200 words: the file path, the recommendation in one sentence, the decisions needed (who, by when), and anything to do this week.
 

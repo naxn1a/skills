@@ -42,6 +42,7 @@ Legal, security, money-movement, and personal-data requirements are never delete
 ## 3. Phase 0 — test the idea
 
 - **Goal:** evidence that people want this badly enough to use or pay, in days or a few weeks.
+- **Who pays:** test the side that pays (or must change how it works) first; in a two-sided product that is often the supplier, not the user.
 - **Architecture:** usually no custom system. A landing page, a form, a payment link, a LINE group or spreadsheet, people doing the work by hand (a "concierge" or "Wizard of Oz" test). Build only what the test cannot run without.
 - **Measure:** sign-ups or deposits per visitor, how many come back, what they asked for that you didn't offer.
 - **Move to Phase 1 when:** a defined number of real users or payments in a defined time, set before the test starts. Set the kill criterion at the same time: the result and date that mean stop or change the idea.
@@ -65,7 +66,7 @@ Legal, security, money-movement, and personal-data requirements are never delete
 
 - **Goal:** remove the limits on growth: operational scalability, distribution, and the team.
 - **Architecture:** split only where a measured limit forces it (a hot path, a team that blocks another team, a data store at its ceiling). Add capacity before it is needed, reliability targets that match revenue at risk, and on-call that a growing team can carry.
-- **Blitzscale only when the market rewards it.** Choosing speed over efficiency, even at high cost and with some chaos, is right when the market is winner-take-most (network effects, scale economies, switching costs) and a well-funded rival is racing for it. Then: buy capacity and managed services instead of building, accept known inefficiencies, let small fires burn while fixing the ones that threaten customers or money. When the market is local, fragmented, or regulated (a clinic chain, a school), there is no prize for being first at all costs: grow at the speed the business can absorb.
+- **Blitzscale only when the market rewards it.** Choosing speed over efficiency, even at high cost and with some chaos, is right when the market is winner-take-most (network effects, scale economies, switching costs) and a well-funded rival is racing for it. Then: buy capacity and managed services instead of building, accept known inefficiencies, let small fires burn while fixing the ones that threaten customers or money. When the market is local, fragmented, or regulated (a clinic chain, a school), there is no prize for being first at all costs: grow at the speed the business can absorb. In a contested marketplace, supply usually decides the race: lock in supply (exclusive or preferred terms with sellers, partners, inspectors) in the contested areas and defend the home base before spreading thin, and steer everything by one North Star metric.
 - **Measure:** the limiter you are removing, cost per unit of growth, incident rate and recovery time, time for a new engineer to ship.
 - **Move to Phase 4 when:** growth is steady and efficiency now matters more than speed.
 
