@@ -1,0 +1,7 @@
+{
+  "name": "engineering",
+  "license": "MIT",
+  "description": "Engineering skills from pskills. Includes scrutinize: an outsider-perspective end-to-end review of a plan, PR, or code change.",
+  "author": { "name": "naxn1a" },
+  "keywords": ["skills", "engineering", "scrutinize", "review"]
+}

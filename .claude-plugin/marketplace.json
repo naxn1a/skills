@@ -3,11 +3,22 @@
   "owner": {
     "name": "naxn1a"
   },
-  "description": "Personal Claude Code marketplace: the pskills plugin, plus cursor-team-kit and pstack from cursor/plugins.",
+  "description": "Personal Claude Code marketplace: pskills (all skills), the engineering and planning category plugins, plus cursor-team-kit and pstack from cursor/plugins.",
   "plugins": [
     {
       "name": "pskills",
-      "source": "./"
+      "source": "./",
+      "description": "All pskills skills: engineering + planning"
+    },
+    {
+      "name": "engineering",
+      "description": "Engineering skills: scrutinize",
+      "source": "./plugins/engineering"
+    },
+    {
+      "name": "planning",
+      "description": "Planning skills: meeting, architect",
+      "source": "./plugins/planning"
     },
     {
       "name": "cursor-team-kit",

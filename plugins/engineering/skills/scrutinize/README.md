@@ -14,7 +14,7 @@ The review is read-only. After the report, it asks which findings to fix and edi
 
 ## When it triggers
 
-Only when you invoke it: `/scrutinize` (in Claude Code: `/pskills:scrutinize`). Claude does not load it on its own (`disable-model-invocation: true`).
+Only when you invoke it: `/scrutinize` (as a plugin: `/engineering:scrutinize`, or `/pskills:scrutinize` from the all-in-one plugin). Claude does not load it on its own (`disable-model-invocation: true`).
 
 ## Credits
 

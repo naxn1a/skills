@@ -15,7 +15,7 @@ Claude replies and writes notes in the language you use.
 
 Only when you invoke it. Claude does not load it on its own (`disable-model-invocation: true`).
 
-- Open: `/meeting <topic>` (in Claude Code: `/pskills:meeting`).
+- Open: `/meeting <topic>` (as a plugin: `/planning:meeting`, or `/pskills:meeting` from the all-in-one plugin).
 - Close: `/meeting end`, or say "end the meeting", "ปิดประชุม", "จบประชุม" while a meeting is open.
 
 ## Thinking principles

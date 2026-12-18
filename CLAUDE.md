@@ -2,7 +2,8 @@
 
 ## Repo shape
 
-- Claude Code plugin. Each skill is a folder under `skills/`. Plugin manifests live in `.claude-plugin/`.
+- Claude Code marketplace. Skills are grouped by category: each category is a plugin at `plugins/<category>/` with its own `.claude-plugin/plugin.json`, and each skill is a folder under `plugins/<category>/skills/`.
+- The root `.claude-plugin/` holds `marketplace.json` (lists every category plugin) and `plugin.json` for `pskills`, the all-in-one plugin. Its `skills` field points at every category's `skills/` folder. Adding a category means adding it in both files.
 - Discover current skills and files by listing directories. Do not rely on memory or this file for names.
 
 ## Skill conventions
@@ -19,7 +20,7 @@
 - After adding, removing, or changing a skill, update in the same change:
   1. That skill's `README.md`
   2. The skill list in root `README.md`
-  3. Manifest descriptions in `.claude-plugin/` if they mention the skill list
+  3. Manifest descriptions that mention the skill list: the category's `plugin.json`, root `plugin.json`, and `marketplace.json`
 
 ## Working efficiently
 

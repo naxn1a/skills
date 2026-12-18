@@ -6,37 +6,51 @@ Personal Claude Code plugin with custom skills.
 
 ### Claude Code plugin
 
-Installs all skills.
+Add the marketplace once, then install all skills or only one category.
 
 ```
-/plugin marketplace add naxn1a/skills
-/plugin install pskills@pskills
+/plugin marketplace add naxn1a/pskills
 ```
+
+| Plugin | Skills | Install |
+|--------|--------|---------|
+| `pskills` | All skills below | `/plugin install pskills@pskills` |
+| `engineering` | scrutinize | `/plugin install engineering@pskills` |
+| `planning` | meeting, architect | `/plugin install planning@pskills` |
+
+Install either `pskills` or the category plugins, not both: the same skill would show up twice under two prefixes.
 
 ### skills CLI
 
-Uses [`npx skills`](https://github.com/vercel-labs/skills). It copies or symlinks the skill folders without installing a plugin. Add `-g` to install for your user instead of the current project.
+Uses [`npx skills`](https://github.com/vercel-labs/skills). It copies or symlinks the skill folders without installing a plugin. It has no categories: pick skills by name. Add `-g` to install for your user instead of the current project.
 
 ```bash
 # List available skills
-npx skills add naxn1a/skills --list
+npx skills add naxn1a/pskills --list
 
-# Install selected skills
-npx skills add naxn1a/skills --skill scrutinize --skill meeting --skill architect -a claude-code
+# Install one category, e.g. planning
+npx skills add naxn1a/pskills --skill meeting --skill architect -a claude-code
 
 # Install all skills
-npx skills add naxn1a/skills --skill '*' -a claude-code -y
+npx skills add naxn1a/pskills --skill '*' -a claude-code -y
 ```
 
 ## Skills
 
-Every skill runs only when you invoke it: type `/<skill>` (installed as a plugin: `/pskills:<skill>`). Claude never loads them on its own.
+Every skill runs only when you invoke it: type `/<skill>`. Installed as a plugin, the prefix is the plugin name: `/pskills:<skill>`, or `/engineering:<skill>` and `/planning:<skill>`. Claude never loads them on its own.
+
+### engineering
 
 | Skill | Description |
 |-------|-------------|
-| [scrutinize](skills/scrutinize/README.md) | Outsider-perspective end-to-end review of a plan, PR, or code change |
-| [meeting](skills/meeting/README.md) | 1:1 meeting that debates one topic to a decision and records only confirmed decisions in `meetings/*.md`; `/meeting end` closes it |
-| [architect](skills/architect/README.md) | Senior Solutions Architect sized to the product's phase (idea, MVP, growth, scale): discovery, capacity and cost math, options compared on trade-offs, one recommendation with labeled facts and assumptions, design docs and ADRs |
+| [scrutinize](plugins/engineering/skills/scrutinize/README.md) | Outsider-perspective end-to-end review of a plan, PR, or code change |
+
+### planning
+
+| Skill | Description |
+|-------|-------------|
+| [meeting](plugins/planning/skills/meeting/README.md) | 1:1 meeting that debates one topic to a decision and records only confirmed decisions in `meetings/*.md`; `/meeting end` closes it |
+| [architect](plugins/planning/skills/architect/README.md) | Senior Solutions Architect sized to the product's phase (idea, MVP, growth, scale): discovery, capacity and cost math, options compared on trade-offs, one recommendation with labeled facts and assumptions, design docs and ADRs |
 
 ## Other installed plugins and skills
 
@@ -54,7 +68,7 @@ Third-party plugins and skills used alongside this one. Not part of this repo.
 
 ### Cursor, via the pskills marketplace
 
-Listed in this repo's `.claude-plugin/marketplace.json`. Each is pulled from a folder of [cursor/plugins](https://github.com/cursor/plugins) at install time, so no code lives in this repo. After `/plugin marketplace add naxn1a/skills`, install each with `/plugin install <plugin>@pskills`.
+Listed in this repo's `.claude-plugin/marketplace.json`. Each is pulled from a folder of [cursor/plugins](https://github.com/cursor/plugins) at install time, so no code lives in this repo. After `/plugin marketplace add naxn1a/pskills`, install each with `/plugin install <plugin>@pskills`.
 
 | Plugin | Source | Description |
 |--------|--------|-------------|

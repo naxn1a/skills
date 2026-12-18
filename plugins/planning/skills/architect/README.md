@@ -22,7 +22,7 @@ Replies are in your language (Thai in, Thai out), with technical terms in Englis
 
 ## When it triggers
 
-Only when you invoke it: `/architect` (in Claude Code: `/pskills:architect`). Claude does not load it on its own (`disable-model-invocation: true`).
+Only when you invoke it: `/architect` (as a plugin: `/planning:architect`, or `/pskills:architect` from the all-in-one plugin). Claude does not load it on its own (`disable-model-invocation: true`).
 
 ## References
 

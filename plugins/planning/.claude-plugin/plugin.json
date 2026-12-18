@@ -1,0 +1,7 @@
+{
+  "name": "planning",
+  "license": "MIT",
+  "description": "Planning skills from pskills. Includes meeting: 1:1 meetings that debate a topic to a decision and record only confirmed decisions; and architect: a senior Solutions Architect that designs systems for the product's current phase with explicit trade-offs, estimates, and labeled assumptions.",
+  "author": { "name": "naxn1a" },
+  "keywords": ["skills", "planning", "meeting", "decision", "architecture", "solutions-architect"]
+}
