@@ -30,6 +30,8 @@ npx skills add naxn1a/skills --skill '*' -a claude-code -y
 
 ## Skills
 
+Every skill runs only when you invoke it: type `/<skill>` (installed as a plugin: `/pskills:<skill>`). Claude never loads them on its own.
+
 | Skill | Description |
 |-------|-------------|
 | [scrutinize](skills/scrutinize/README.md) | Outsider-perspective end-to-end review of a plan, PR, or code change |
