@@ -1,6 +1,7 @@
 ---
 name: meeting
-description: Opens a 1:1 meeting with Claude to debate one topic until the best decision is reached (e.g. launching a new product, choosing a tech stack, setting prices, planning strategy). Claude acts as a direct sparring partner who pushes back, uses first principles / Musk's 5-step algorithm and lessons from the PayPal Mafia, and records only confirmed decisions in meetings/*.md. Use this skill whenever the user types /meeting or says "start a meeting about ...", "let's meet on ...", "let's decide ... together", "เปิดประชุม", "มาประชุมเรื่อง...", "ขอ meeting เรื่อง...", even without the word "meeting", whenever they clearly want to talk something through to a decision and have it written down. Also use it to close a meeting: when the user types /meeting end or says "end the meeting", "wrap up the meeting", "that's enough for now", "ปิดประชุม", "จบประชุม", "พอแค่นี้ก่อน" while a meeting is open.
+description: Opens a 1:1 meeting with Claude to debate one topic until the best decision is reached (e.g. launching a new product, choosing a tech stack, setting prices, planning strategy). Claude acts as a direct sparring partner who pushes back, uses first principles / Musk's 5-step algorithm and lessons from the PayPal Mafia, and records only confirmed decisions in meetings/*.md. Runs only when invoked: /meeting <topic> to open, /meeting end to close.
+disable-model-invocation: true
 ---
 
 # Meeting

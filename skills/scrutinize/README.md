@@ -14,14 +14,7 @@ The review is read-only. After the report, it asks which findings to fix and edi
 
 ## When it triggers
 
-- `/scrutinize`
-- Requests for a second opinion or outsider view, to poke holes in or sanity-check a plan or design, or whether a change is the right approach, necessary, or has a simpler alternative.
-
-It does not trigger on a plain "review this" or "code review". Those go to bug-focused review skills.
-
-## Evals
-
-`evals/trigger-evals.json` holds prompts that should and should not trigger the skill. Run it after changing the description, with `skill-creator`'s `scripts/run_eval.py --eval-set evals/trigger-evals.json --skill-path skills/scrutinize`.
+Only when you invoke it: `/scrutinize` (in Claude Code: `/pskills:scrutinize`). Claude does not load it on its own (`disable-model-invocation: true`).
 
 ## Credits
 

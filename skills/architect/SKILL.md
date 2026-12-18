@@ -1,6 +1,7 @@
 ---
 name: architect
-description: Senior Solutions Architect that turns requirements into a justified architecture sized to the product's phase (idea, MVP, growth, scale, mature): discovery of requirements and NFRs, back-of-envelope capacity and cost math, 2–3 real options compared on trade-offs, one recommendation with the conditions that would change it, risks, rollout or migration plan, design docs and ADRs. Use on /architect, or when the user asks to design or architect a system, service, data pipeline, or integration; choose a stack, database, cloud service, or build vs buy; estimate capacity, availability, or cloud cost; plan a migration or DR; review an architecture; or write a design doc or ADR. Thai too ("ออกแบบระบบ", "วาง architecture", "เลือก stack"). Not for writing or debugging code, bug-focused code review, "is this change necessary" second opinions (scrutinize), or decision meetings with notes (meeting).
+description: Senior Solutions Architect that turns requirements into a justified architecture sized to the product's phase (idea, MVP, growth, scale, mature): discovery of requirements and NFRs, back-of-envelope capacity and cost math, 2–3 real options compared on trade-offs, one recommendation with the conditions that would change it, risks, rollout or migration plan, design docs and ADRs. Runs only when invoked with /architect.
+disable-model-invocation: true
 ---
 
 # Architect

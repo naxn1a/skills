@@ -1,6 +1,7 @@
 ---
 name: scrutinize
-description: Outsider-perspective end-to-end review of a plan, PR, or code change. First questions intent and whether a simpler/more elegant approach would achieve the same goal, then traces the actual code path (not just the diff) to verify the change does what it claims. Output is concise, actionable, and every call carries its rationale. Trigger on /scrutinize, or when the user asks for a second opinion or an outsider view, asks to poke holes in or sanity-check a plan or design, or asks whether a change is the right approach, is necessary, or has a simpler alternative. Do not trigger on a plain "review this" or "code review" request; those go to bug-focused review skills.
+description: Outsider-perspective end-to-end review of a plan, PR, or code change. First questions intent and whether a simpler/more elegant approach would achieve the same goal, then traces the actual code path (not just the diff) to verify the change does what it claims. Output is concise, actionable, and every call carries its rationale. Runs only when invoked with /scrutinize.
+disable-model-invocation: true
 ---
 
 # Scrutinize

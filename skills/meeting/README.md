@@ -13,8 +13,10 @@ Claude replies and writes notes in the language you use.
 
 ## When it triggers
 
-- Open: `/meeting <topic>` (in Claude Code: `/pskills:meeting`), "start a meeting about ...", "let's decide ... together", "เปิดประชุม", "มาประชุมเรื่อง...", or any clear request to talk something through to a decision and write it down.
-- Close: `/meeting end`, "end the meeting", "ปิดประชุม", "จบประชุม", "พอแค่นี้ก่อน" while a meeting is open.
+Only when you invoke it. Claude does not load it on its own (`disable-model-invocation: true`).
+
+- Open: `/meeting <topic>` (in Claude Code: `/pskills:meeting`).
+- Close: `/meeting end`, or say "end the meeting", "ปิดประชุม", "จบประชุม" while a meeting is open.
 
 ## Thinking principles
 

@@ -22,10 +22,7 @@ Replies are in your language (Thai in, Thai out), with technical terms in Englis
 
 ## When it triggers
 
-- `/architect` (in Claude Code: `/pskills:architect`)
-- Requests to design or architect a system, service, platform, data pipeline, or integration; choose a stack, database, cloud service, or build vs buy; estimate capacity, availability, or cloud cost; plan a migration or DR; review an architecture; or write a design doc or ADR. Thai phrasing works too ("ออกแบบระบบ", "วาง architecture", "เลือก stack").
-
-It does not trigger for writing or debugging code, bug-focused code review, "is this change necessary" second opinions (use `scrutinize`), or decision meetings with notes (use `meeting`).
+Only when you invoke it: `/architect` (in Claude Code: `/pskills:architect`). Claude does not load it on its own (`disable-model-invocation: true`).
 
 ## References
 
