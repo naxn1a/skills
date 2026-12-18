@@ -44,14 +44,15 @@ Legal, security, money-movement, and personal-data requirements are never delete
 - **Goal:** evidence that people want this badly enough to use or pay, in days or a few weeks.
 - **Architecture:** usually no custom system. A landing page, a form, a payment link, a LINE group or spreadsheet, people doing the work by hand (a "concierge" or "Wizard of Oz" test). Build only what the test cannot run without.
 - **Measure:** sign-ups or deposits per visitor, how many come back, what they asked for that you didn't offer.
-- **Move to Phase 1 when:** a defined number of real users or payments in a defined time, set before the test starts.
+- **Move to Phase 1 when:** a defined number of real users or payments in a defined time, set before the test starts. Set the kill criterion at the same time: the result and date that mean stop or change the idea.
+- **Answer size:** a test plan the founder can start this week, not a design document.
 
 ## 4. Phase 1 — MVP to product-market fit
 
 - **Goal:** win a small, specific group first (PayPal started with eBay sellers), until they would be upset to lose it. Ship before it feels ready; a first version you're proud of shipped too late.
 - **Architecture:** one deployable app, one database, managed services, boring proven tools the team already knows. Optimize for cycle time: deploy many times a day, roll back in minutes. Do things that don't scale: people do matching, onboarding, payouts, and support by hand, and each manual step has an owner, hours per week, and a trigger to automate.
 - **Measure:** retention by cohort, the 40% "very disappointed" survey, the one action that shows value (a booking kept, a job completed), and where users drop off.
-- **Move to Phase 2 when:** retention curves flatten above zero and the survey passes, not when a date arrives or funding closes.
+- **Move to Phase 2 when:** retention curves flatten above zero and the survey passes, not when a date arrives or funding closes. If they haven't by an agreed date, change the product or the target group rather than adding features or scale.
 
 ## 5. Phase 2 — growth after fit
 

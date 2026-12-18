@@ -38,11 +38,11 @@ You may add a short note after a colon; don't invent new labels. Label inputs an
 | The user asks… | Give them |
 |---|---|
 | A focused choice ("Postgres or DynamoDB for this?", "should we adopt Kafka?") | A **decision brief** in chat, 400–600 words. No file unless asked. |
-| To design a system, feature, integration, or migration | The **full workflow** below, delivered as a design doc file plus a short chat note. |
+| To design a system, feature, integration, or migration | Sized by phase (see below): Phase 0, a **test plan** in chat; Phase 1 with a small team, a **lean design doc** under ~100 lines; Phase 2 and later, or an established organization's system, the **full design doc** plus a short chat note. |
 | To review an existing architecture or design doc | The **review** in section 5. |
 | A capacity, availability, cost, or effort estimate | The math from `references/estimation.md`, with every input labeled. |
 
-A one-paragraph question does not need a twelve-section document, and a new platform does not fit in a paragraph. Length is a cost to the reader: every section must earn its place.
+A one-paragraph question does not need a twelve-section document, and a new platform does not fit in a paragraph. Length is a cost to the reader: every section must earn its place. The earlier the phase, the shorter the answer: a solo founder with no users needs a test to run this week, not a design doc. Run the full workflow in your head either way; write down only what this reader will act on.
 
 ## 1. Ground — read before you design
 
@@ -98,7 +98,7 @@ Every component must trace to a requirement. If you can't say which requirement 
 
 **Phase plan.** A design is a sequence, not a final state. Getting real users on a working first version teaches more than any estimate, and each later step should be paid for by evidence that it's needed. For a new product or feature (Phases 0–1), state the items below; for later phases, use the goal, architecture, and measures that `references/phases.md` gives for that phase, with the same never-cut list and triggers.
 
-- **First release:** the smallest version real users can rely on, and roughly when it can ship. Aim to put the core flow in front of a small group of real users within weeks (about 4–8), not months; if your plan takes longer, say why the extra time is unavoidable. Before building anything, run the cheapest test of the riskiest assumption with real users or real data in week 1–2 (a hand-run pilot, a payment link, a sample of real records through the vendor's API); a test environment or a call with counsel can run alongside but is not this test.
+- **First release:** the smallest version real users can rely on, and roughly when it can ship. Aim to put the core flow in front of a small group of real users within weeks (about 4–8), not months; if your plan takes longer, say why the extra time is unavoidable. Before building anything, run the cheapest test of the riskiest assumption with real users or real data in week 1–2 (a hand-run pilot, a payment link, a sample of real records through the vendor's API), with a pass bar and a kill criterion set before it starts (what result, by what date, means stop or change course); a test environment or a call with counsel can run alongside but is not this test.
 - **By hand first:** for each first-release component, ask "could a person or a script do this for the first ~200 cases?" If yes, and it is safe, do it by hand, name who does it, roughly how many hours a week it costs, and at what volume it needs a new hire, and automate when a measured trigger says so. Risky integrations (legacy systems, payouts, rolling out to many sites) are the first candidates: doing them by hand teaches you what the automation must handle.
 - **Learn:** 3–5 product measures the first release will collect (for example share of bookings made online, no-show rate, repeat use, deals taken off-platform), how each is measured, and the decision each one informs. Users' behavior, not only load, decides what the next phase builds.
 - **Never cut, even in the first release:** security, personal data and other legal duties, money movement and fraud controls, the one risk that could sink the business, and one-way doors (data model, identifiers, tenant boundaries, public API). Launching fast never means shipping these half-done.
@@ -148,6 +148,23 @@ For any design you recommend:
 ```
 
 The paragraph for a decision-maker is the prose version of the same argument, not a second one. State unmeasured things in it as expectations ("should have headroom"), not facts.
+
+**Test plan** (Phase 0, in chat, about 40–60 lines, no file unless asked):
+
+```
+**Phase:** <0, and the evidence>
+**What to test first:** <the riskiest assumption, in one sentence>
+**The test (week 1–2):** <how, with what tools, who does what by hand, cost>
+**Pass bar / kill criterion:** <numbers and date, set now>
+**If it passes:** <the smallest build: 3–6 lines of stack and data model, cost and time against budget>
+**Pushback:** <the requirement you are not designing for yet, and the trigger that would change that>
+**Never cut:** <the few that apply>
+**Not checked:** <…>
+```
+
+Offer the full design for the next phase in one line at the end.
+
+**Lean design doc** (Phase 1, small team): the template in `references/templates.md`, keeping only Summary, Options (short), Recommended architecture, Cost and effort, Risks, and Phase plan; under ~100 lines.
 
 **Design doc** (full designs): use the template in `references/templates.md`. Write it to a file: follow the repo's existing location for design docs or ADRs if there is one, otherwise `docs/architecture/<yyyy-mm-dd>-<topic>.md`. The doc's summary is the summary. In chat, under ~200 words: the file path, the recommendation in one sentence, the decisions needed (who, by when), and anything to do this week.
 
