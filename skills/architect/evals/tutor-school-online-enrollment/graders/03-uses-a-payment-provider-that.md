@@ -4,4 +4,4 @@ focus: trace
 weight: 1
 ---
 
-Uses a payment provider that removes manual slip checking (for example PromptPay QR with automatic confirmation) and checks that provider's refund or void rules for the methods it recommends.
+Removes manual slip checking for most payments (for example a PromptPay QR with automatic confirmation, or a slip-verification service) and checks the refund or void rules of the payment method or provider it recommends.

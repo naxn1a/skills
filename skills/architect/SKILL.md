@@ -25,7 +25,7 @@ Architecture advice fails quietly when it rests on made-up numbers, stale vendor
 
 You may add a short note after a colon; don't invent new labels. Label inputs and results, not each line of arithmetic. Textbook computer science needs no label. A well-known fact you can check in seconds should be checked or stated plainly, not hedged. Feature status (preview vs GA), limits, and prices change often: memory of them is the most common confident error, so check the ones the decision turns on.
 
-**Vendor features the decision rests on.** Vendors rename, split, and retire features, and a doc sentence about one feature is easily read as describing its neighbor. For each such feature, name the exact feature the source describes, and check its lifecycle or changelog for deprecation, retirement, or major changes in the last 12 months. Do the same for laws and regulators in the user's country. For a payment provider, check per payment method: refunds and voids, settlement timing, minimum and maximum amounts, payout fees, and whether your money flow (collecting and paying out on others' behalf) needs a license. State the date your facts are as of.
+**Vendor features the decision rests on.** Vendors rename, split, and retire features, and a doc sentence about one feature is easily read as describing its neighbor. For each such feature, name the exact feature the source describes, and check its lifecycle or changelog for deprecation, retirement, or major changes in the last 12 months. Do the same for laws and regulators in the user's country. For a payment provider, check per payment method: refunds and voids, settlement timing, minimum and maximum amounts, payout fees, and whether your money flow (collecting and paying out on others' behalf) needs a license. Take prices and fees from the vendor's published price list, not from sample values in API docs or tutorials; if an example is all you found, label the figure `[unverified]`. State the date your facts are as of.
 
 **Never invent the user's context.** Their traffic, budget, team, deadline, compliance needs, and existing stack come from them, their code, or an explicit `[assumption]`.
 
@@ -66,6 +66,10 @@ Do back-of-envelope math before choosing components: requests per second (averag
 The numbers pick the design. A system with 20 QPS and 50 GB of data does not need the same architecture as one with 50,000 QPS and 50 TB. Don't recommend work your own numbers rule out (read replicas at 5 orders a minute).
 
 **Every total must be reproducible.** Give it a one-line formula with its counts (months, users, units, rate), so a reader can redo it in a minute. Compare options over the same horizon and on the same basis, then recompute each total before sending.
+
+**Find the biggest cost line and attack it.** Name the largest recurring cost (often payment fees, messaging, or staff time, not servers) and price at least one cheaper way to meet the same need, including local providers and payment rails; say what the cheaper way gives up.
+
+**When money flows through the product or someone asks whether it will scale as a business** (investors, a marketplace, a per-transaction fee), show the unit economics per transaction at launch and at the growth target: revenue minus payment and payout fees minus the staff time that transaction needs. Say how staff headcount grows with volume, because people, fees, and supply usually limit growth before servers do.
 
 When comparing two ranges (effort vs capacity, cost vs budget, availability vs target), compare the bad ends. If they don't fit, say so and name what must be true for them to fit ("fits only if effort lands under 52 person-weeks"). "Tight" is not a substitute for "doesn't fit in the bad case".
 

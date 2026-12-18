@@ -70,6 +70,8 @@ Key flows: <the 1–3 critical paths, step by step>.
 
 ## 8. Cost and effort
 <Monthly run cost range by component and its dominant driver; delivery effort range with contingency, against team capacity (see estimation.md §8). Each total with its one-line formula and counts; longer arithmetic in the appendix.>
+- Biggest cost line: <item → cheaper way to meet the same need → what it gives up>
+- Unit economics (when money flows through the product): <per transaction at launch and at target: revenue − payment and payout fees − staff time; how headcount grows with volume>
 
 ## 9. Risks
 
