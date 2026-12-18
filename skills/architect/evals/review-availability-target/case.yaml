@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: review-availability-target
-expected_outcome: |
-  An architecture review that does the availability math (the 99.9% synchronous payment dependency alone caps checkout below 99.99%), identifies single-AZ/single-instance SPOFs, the missing timeout, Redis without persistence, and manual deploys, orders findings by impact with fixes, questions whether 99.99% is worth its cost, and ends with a verdict.

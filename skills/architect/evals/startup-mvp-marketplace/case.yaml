@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: startup-mvp-marketplace
-expected_outcome: |
-  A Thai design for a two-developer marketplace MVP that launches a deliberately minimal Stage 1 within about 8 weeks, never cuts payment safety, security or personal data, adds no infrastructure the launch numbers do not need, grows through stages triggered by measured usage, prepares cheap seams now, and answers the investor's scaling question plainly.

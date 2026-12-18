@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: onprem-to-cloud-migration
-expected_outcome: |
-  A migration plan that converts 2M API calls/day to requests per second, sizes the 1.2 TB + 40 GB/month database, compares rehost/replatform/refactor-style options with one recommendation, judges whether 6 months is realistic for a 4-person team new to cloud using an itemized effort estimate, covers data migration with coexistence, cut-over and rollback, treats SQL Server licensing and cloud prices as checked or labeled unverified, and gives a monthly cost range.

@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: tutor-school-online-enrollment
-expected_outcome: |
-  A Thai design for a small tutoring school that gets real students enrolling and paying online before term starts in 10 weeks, keeps manual work where a person can handle early volume, buys video hosting and payments instead of building them, checks refund rules of the payment provider, protects minors' personal data, and grows through stages triggered by measured use.

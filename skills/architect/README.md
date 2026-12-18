@@ -38,4 +38,4 @@ It does not trigger for writing or debugging code, bug-focused code review, "is 
 
 ## Evals
 
-`evals/` holds test cases in the `claude plugin eval` layout (one folder per case, with `prompt.md`, `case.yaml`, and `graders/`).
+`evals/` holds test cases in the `claude plugin eval` layout (one folder per case, with `prompt.md`, `case.yaml`, and `graders/`). Three cases cover the phases: `idea-stage-court-booking` (Phase 0, solo founder), `thai-clinic-booking-design` (Phase 1 product in an established company), and `post-pmf-car-marketplace-blitz` (post-fit growth in a contested market).

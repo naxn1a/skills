@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: llm-support-build-vs-buy
-expected_outcome: |
-  A buy-vs-build recommendation for AI reply drafting that computes the build option's usage cost with arithmetic, includes engineering effort in the comparison, labels or verifies vendor prices and features, handles personal data as checks rather than legal conclusions, proposes a measured pilot, names flip conditions, and keeps the leadership-facing text no stronger than the analysis.

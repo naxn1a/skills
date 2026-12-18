@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: line-notify-migration-thai
-expected_outcome: |
-  A short Thai decision brief that catches that the planned notification service is discontinued, names a current replacement, shows monthly message volume and cost per option with reproducible arithmetic, handles customers who have not linked LINE, fits a one-developer team, and commits to one recommendation without producing a document file.

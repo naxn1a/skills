@@ -1,4 +1,0 @@
-schema_version: "1.1"
-name: gcp-backend-review
-expected_outcome: |
-  An English architecture review that gives a verdict first, catches the cost table's arithmetic error, the single-document counter hot spot, the deprecated image registry, and the unsupported contractual 99.99% commitment, notices the reporting database is off the critical path, orders findings by impact with the smallest fix, and labels vendor facts.
