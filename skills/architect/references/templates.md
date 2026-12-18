@@ -82,7 +82,9 @@ Riskiest assumption: <which one>, test it by <cheapest experiment> before <which
 <Phases, each usable and reversible. For migrations: data movement (including existing records at cut-over), coexistence, rollback, cut-over, decommission.>
 
 ## 11. Stages and open questions
-- Stage 1 (launch): <smallest version real users can rely on; what is left out or done by hand; when it can ship>
+- Stage 1 (launch): <smallest version real users can rely on; when real users first use it (aim: weeks)>
+- By hand first: <component → who does it by hand, hours/week, trigger to automate>
+- Learn: <3–5 product measures → how measured → decision each informs>
 - Never cut in Stage 1: <security, personal data and legal duties, money and fraud controls, the risk that could sink the business, one-way doors that apply here>
 - Stage 2+: <measured trigger from real use> → <what changes>
 - Prepared now: <cheap choices today that keep the next stage from being a rewrite>
