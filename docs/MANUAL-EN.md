@@ -25,7 +25,7 @@ Three states. Keep the always-on set small, because everything in it is loaded i
 
 | State | Plugins |
 |-------|---------|
-| **Always on** | ponytail, security-guidance, scrutinize (pskills), commit-commands, humanizer, skill-creator, impeccable (if you do frontend work), an LSP plugin for your main language, caveman with `defaultMode: manual` |
+| **Always on** | ponytail, security-guidance, scrutinize (pskills), commit-commands, skill-creator, impeccable (if you do frontend work), an LSP plugin for your main language, caveman with `defaultMode: manual` |
 | **Installed, off until needed** | pstack, cursor-team-kit, claude-security |
 | **Removed** | andrej-karpathy-skills (replaced by rules in `~/.claude/CLAUDE.md`), frontend-design (overlaps impeccable), Context7 (not needed) |
 
@@ -69,12 +69,6 @@ Built-in commands that need no install: `/code-review`, `/security-review`, `/in
 
 - **Commands:** `/commit-commands:commit`, `/commit-commands:commit-push-pr` (needs `gh`), `/commit-commands:clean_gone`.
 - **Why this over caveman-commit:** it stages and commits, follows the repo's commit style, keeps secrets such as `.env` out, and can open the PR. caveman-commit only writes a message.
-
-### humanizer (`humanizer@humanizer`)
-
-- **What:** Rewrites AI-sounding prose without changing meaning.
-- **How it runs:** Manual (`/humanizer:humanizer`) or "humanize this".
-- **Limit:** its patterns are for English. Expect little effect on Thai text.
 
 ### skill-creator (`skill-creator@claude-plugins-official`)
 
@@ -120,7 +114,7 @@ Built-in commands that need no install: `/code-review`, `/security-review`, `/in
 | Conflict | What goes wrong | Resolution |
 |----------|-----------------|------------|
 | karpathy vs ponytail | karpathy says "if unclear, ask". ponytail says "a vague request gets the smallest version". Claude picks whichever is in context. Their simplicity rules duplicate each other. | Remove karpathy. Keep its non-overlapping rules in `CLAUDE.md` and state they override ponytail. |
-| caveman vs humanizer, and caveman vs docs | caveman compresses everything, including README and PR text. | `CLAUDE.md` rule: text for people gets full sentences. Run `/caveman off` before writing if output is still terse. |
+| caveman vs docs | caveman compresses everything, including README and PR text. | `CLAUDE.md` rule: text for people gets full sentences. Run `/caveman off` before writing if output is still terse. |
 | ponytail-review vs caveman-review vs review-and-ship | "review this PR" matches more than one skill. | `CLAUDE.md` routing: "review this" goes to ponytail-review. Others only by name. |
 | scrutinize vs ponytail-review | "is this overkill?" matches both. | Routing: "should we do this" and "simpler way" go to scrutinize. "Is it correct" goes to ponytail-review. |
 | caveman-commit vs commit-commands | caveman-commit triggers on "/commit" and on staging. | Routing: commits go to `/commit-commands:commit`. caveman-commit only by name. |
@@ -219,7 +213,6 @@ Always-on cost per plugin, from `claude plugin details` plus measured hook outpu
 | cursor-team-kit | ~900 | |
 | impeccable | ~250 | Plus hooks |
 | scrutinize | ~170 | |
-| humanizer | ~160 | |
 | skill-creator | ~90 | |
 | commit-commands | ~70 | |
 | andrej-karpathy-skills | ~70 | ~630 when the skill loads. Removed |
@@ -252,9 +245,9 @@ Enable heavy plugins only for the phase that needs them. Small fixes only need p
 | 2. Design | Plan before code | plan mode, `/pstack:poteto-mode`, `/impeccable shape`, `threat-model`, `/scrutinize docs/design.md` | pstack, claude-security (sensitive systems) |
 | 3. Build | Small slices, one per session | ponytail, security-guidance, `/impeccable polish`, test-first bug fixes | pstack (large work) |
 | 4. Verify | Prove it works | `/ponytail-review`, `/security-review`, `/pstack:blast-radius`, `/pstack:interrogate`, `/cursor-team-kit:verify-this`, `/cursor-team-kit:control-ui` | cursor-team-kit (UI checks) |
-| 5. PR | Easy to review | `/commit-commands:commit-push-pr`, `/caveman off` then `/humanizer:humanizer` for the description, `/cursor-team-kit:make-pr-easy-to-review` | |
+| 5. PR | Easy to review | `/commit-commands:commit-push-pr`, `/caveman off` before writing the description, `/cursor-team-kit:make-pr-easy-to-review` | |
 | 6. CI and feedback | Green and addressed | `/cursor-team-kit:fix-ci`, `/cursor-team-kit:loop-on-ci`, `/cursor-team-kit:get-pr-comments`, `/commit-commands:clean_gone` | cursor-team-kit |
-| 7. Deliver | Safe and documented | `/claude-security`, `/ponytail-debt` written to `PONYTAIL-DEBT.md`, humanizer for docs, `/cursor-team-kit:what-did-i-get-done` | claude-security |
+| 7. Deliver | Safe and documented | `/claude-security`, `/ponytail-debt` written to `PONYTAIL-DEBT.md`, `/cursor-team-kit:what-did-i-get-done` | claude-security |
 | 8. Retrospective | Turn lessons into rules | `/pstack:reflect`, skill-creator, `CLAUDE.md` | pstack |
 
 Toggle a plugin:
@@ -281,7 +274,7 @@ Three kinds of review, three questions:
 - Run something before believing it works. Read the diff on important work.
 - Turn on pstack, cursor-team-kit and claude-security only for the phase that needs them.
 - Call overlapping skills by full name (`/<plugin>:<skill>`).
-- Use humanizer, with caveman off, for anything people read.
+- Turn caveman off (`/caveman off`) before writing anything people read.
 - Keep `scripts/install-plugins.sh` and the README's Community table in sync.
 - Turn on auto-update for the `pskills` marketplace (`/plugin` → Marketplaces). Third-party marketplaces default to off.
 - Read a skill's `SKILL.md` before installing it, especially from small community repos.

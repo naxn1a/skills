@@ -35,6 +35,39 @@ npx skills add naxn1a/pskills --skill meeting --skill architect -a claude-code
 npx skills add naxn1a/pskills --skill '*' -a claude-code -y
 ```
 
+## Update
+
+### Claude Code plugin
+
+In a session:
+
+```
+/plugin marketplace update pskills
+/reload-plugins
+```
+
+Or from your shell:
+
+```bash
+claude plugin marketplace update pskills
+claude plugin update pskills@pskills
+```
+
+Use `engineering@pskills` or `planning@pskills` if you installed a category. Update the marketplace first so Claude Code sees new plugins and skills. The new version loads in your next session, or after `/reload-plugins`.
+
+### skills CLI
+
+```bash
+# Check for updates
+npx skills check
+
+# Update every installed skill, or only the ones you name
+npx skills update
+npx skills update meeting architect
+```
+
+Add `-g` for skills installed for your user. Skills moved from `skills/<skill>` to `plugins/<category>/skills/<skill>`. If `update` can't find a skill installed before that move, add it again with `npx skills add naxn1a/pskills --skill <skill> -a claude-code`.
+
 ## Skills
 
 Every skill runs only when you invoke it: type `/<skill>`. Installed as a plugin, the prefix is the plugin name: `/pskills:<skill>`, or `/engineering:<skill>` and `/planning:<skill>`. Claude never loads them on its own.
@@ -91,6 +124,5 @@ The `<profile>` argument is required and selects which Claude config directory t
 |--------|--------|-------------|
 | `andrej-karpathy-skills@karpathy-skills` | [forrestchang/andrej-karpathy-skills](https://github.com/forrestchang/andrej-karpathy-skills) | Guidelines to reduce common LLM coding mistakes |
 | `caveman@caveman` | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | Terse caveman voice to cut output tokens, plus commit, review, and compress skills |
-| `humanizer@humanizer` | [blader/humanizer](https://github.com/blader/humanizer) | Rewrite AI-sounding prose without changing meaning |
 | `impeccable@impeccable` | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Design commands to shape, critique, audit, and polish frontends (`/impeccable polish`, `/impeccable audit`, ...) |
 | `ponytail@ponytail` | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | Lazy senior dev mode: smallest complete change, plus review, audit, and debt-ledger skills |

@@ -29,7 +29,7 @@
 
 | สถานะ | Plugin |
 |-------|--------|
-| **เปิดตลอด** | ponytail, security-guidance, scrutinize (pskills), commit-commands, humanizer, skill-creator, impeccable (ถ้าทำ frontend), LSP plugin ของภาษาหลัก, caveman ตั้ง `defaultMode: manual` |
+| **เปิดตลอด** | ponytail, security-guidance, scrutinize (pskills), commit-commands, skill-creator, impeccable (ถ้าทำ frontend), LSP plugin ของภาษาหลัก, caveman ตั้ง `defaultMode: manual` |
 | **ติดตั้งไว้แต่ปิดอยู่ เปิดเมื่อใช้** | pstack, cursor-team-kit, claude-security |
 | **ถอดออก** | andrej-karpathy-skills (ใช้กฎใน `~/.claude/CLAUDE.md` แทน), frontend-design (ซ้ำกับ impeccable), Context7 (ไม่จำเป็น) |
 
@@ -86,12 +86,6 @@
 - **คำสั่ง:** `/commit-commands:commit`, `/commit-commands:commit-push-pr` (ต้องมี `gh`), `/commit-commands:clean_gone`
 - **ทำไมเลือกตัวนี้แทน caveman-commit:** stage และ commit ให้, ใช้สไตล์ commit เดียวกับ repo, กันไฟล์ลับอย่าง `.env` ไม่ให้เข้า commit และเปิด PR ได้ ส่วน caveman-commit แค่เขียนข้อความ commit
 
-### humanizer (`humanizer@humanizer`)
-
-- **คืออะไร:** เขียนข้อความที่อ่านแล้วรู้ว่า AI เขียนใหม่ ให้อ่านเป็นธรรมชาติ โดยไม่เปลี่ยนความหมาย
-- **ทำงานอย่างไร:** เรียกเอง (`/humanizer:humanizer`) หรือพิมพ์ "humanize this"
-- **ข้อจำกัด:** pattern ที่ใช้ออกแบบมาสำหรับภาษาอังกฤษ ใช้กับข้อความภาษาไทยได้ผลน้อย
-
 ### skill-creator (`skill-creator@claude-plugins-official`)
 
 - **คืออะไร:** สร้าง แก้ไข eval และ benchmark skill ใช้เมื่อเจอบทเรียนเดิมซ้ำจนควรทำเป็น skill
@@ -139,7 +133,7 @@
 | คู่ที่ชน | ปัญหา | วิธีแก้ |
 |---------|-------|--------|
 | karpathy กับ ponytail | karpathy บอกว่า "ถ้าไม่ชัดให้ถาม" แต่ ponytail บอกว่า "ถ้าสั่งกว้างๆ ให้ทำเวอร์ชันเล็กสุด" Claude จะทำตามตัวที่อยู่ใน context ตอนนั้น และกฎเรื่องความเรียบง่ายก็ซ้ำกัน | ถอด karpathy ออก เก็บเฉพาะกฎที่ไม่ซ้ำไว้ใน `CLAUDE.md` และระบุว่ากฎเหล่านั้นมาก่อน ponytail |
-| caveman กับ humanizer และ caveman กับเอกสาร | caveman ย่อทุกอย่าง รวมถึง README และข้อความใน PR | กฎใน `CLAUDE.md`: ข้อความที่คนจะอ่านต้องเขียนเป็นประโยคเต็ม ถ้ายังห้วนอยู่ ให้ `/caveman off` ก่อนเขียน |
+| caveman กับเอกสาร | caveman ย่อทุกอย่าง รวมถึง README และข้อความใน PR | กฎใน `CLAUDE.md`: ข้อความที่คนจะอ่านต้องเขียนเป็นประโยคเต็ม ถ้ายังห้วนอยู่ ให้ `/caveman off` ก่อนเขียน |
 | ponytail-review, caveman-review และ review-and-ship | คำว่า "review this PR" ตรงกับหลาย skill | `CLAUDE.md` กำหนดว่า "review this" ไปที่ ponytail-review ตัวอื่นใช้เมื่อเรียกชื่อเท่านั้น |
 | scrutinize กับ ponytail-review | "is this overkill?" ตรงกับทั้งสองตัว | กำหนดว่า "ควรทำไหม" และ "มีทางที่ง่ายกว่าไหม" ไปที่ scrutinize ส่วน "ถูกต้องไหม" ไปที่ ponytail-review |
 | caveman-commit กับ commit-commands | caveman-commit ทำงานเมื่อพิมพ์ "/commit" และตอน stage ไฟล์ | กำหนดว่า commit ใช้ `/commit-commands:commit` ส่วน caveman-commit ใช้เมื่อเรียกชื่อเท่านั้น |
@@ -255,7 +249,6 @@ token ของ plugin ที่เปิดตลอดถูกส่งไป
 | cursor-team-kit | ~900 | |
 | impeccable | ~250 | บวก hook |
 | scrutinize | ~170 | |
-| humanizer | ~160 | |
 | skill-creator | ~90 | |
 | commit-commands | ~70 | |
 | andrej-karpathy-skills | ~70 | ~630 เมื่อ skill ถูกโหลด ถอดออกแล้ว |
@@ -288,9 +281,9 @@ token ของ plugin ที่เปิดตลอดถูกส่งไป
 | 2. Design | วางแผนก่อนเขียนโค้ด | plan mode, `/pstack:poteto-mode`, `/impeccable shape`, `threat-model`, `/scrutinize docs/design.md` | pstack, claude-security (ระบบที่มีข้อมูลอ่อนไหว) |
 | 3. Build | ทำทีละชิ้นเล็ก หนึ่งชิ้นต่อหนึ่ง session | ponytail, security-guidance, `/impeccable polish`, เขียน test ก่อนแก้บั๊ก | pstack (งานใหญ่) |
 | 4. Verify | พิสูจน์ว่าใช้ได้จริง | `/ponytail-review`, `/security-review`, `/pstack:blast-radius`, `/pstack:interrogate`, `/cursor-team-kit:verify-this`, `/cursor-team-kit:control-ui` | cursor-team-kit (ตรวจ UI) |
-| 5. PR | ทำให้รีวิวง่าย | `/commit-commands:commit-push-pr`, `/caveman off` แล้ว `/humanizer:humanizer` สำหรับคำอธิบาย PR, `/cursor-team-kit:make-pr-easy-to-review` | |
+| 5. PR | ทำให้รีวิวง่าย | `/commit-commands:commit-push-pr`, `/caveman off` ก่อนเขียนคำอธิบาย PR, `/cursor-team-kit:make-pr-easy-to-review` | |
 | 6. CI และ feedback | CI ผ่าน และแก้ตามรีวิวครบ | `/cursor-team-kit:fix-ci`, `/cursor-team-kit:loop-on-ci`, `/cursor-team-kit:get-pr-comments`, `/commit-commands:clean_gone` | cursor-team-kit |
-| 7. ส่งมอบ | ปลอดภัยและมีเอกสาร | `/claude-security`, `/ponytail-debt` เขียนลง `PONYTAIL-DEBT.md`, humanizer สำหรับเอกสาร, `/cursor-team-kit:what-did-i-get-done` | claude-security |
+| 7. ส่งมอบ | ปลอดภัยและมีเอกสาร | `/claude-security`, `/ponytail-debt` เขียนลง `PONYTAIL-DEBT.md`, `/cursor-team-kit:what-did-i-get-done` | claude-security |
 | 8. ทบทวน | เปลี่ยนบทเรียนเป็นกฎ | `/pstack:reflect`, skill-creator, `CLAUDE.md` | pstack |
 
 เปิดหรือปิด plugin:
@@ -317,7 +310,7 @@ claude plugin disable pstack@pskills
 - รันจริงก่อนเชื่อว่าใช้ได้ และอ่าน diff เองในงานสำคัญ
 - เปิด pstack, cursor-team-kit และ claude-security เฉพาะช่วงที่ใช้
 - เรียก skill ที่ทำงานซ้อนกันด้วยชื่อเต็ม (`/<plugin>:<skill>`)
-- ใช้ humanizer กับทุกอย่างที่คนจะอ่าน และปิด caveman ก่อน
+- ปิด caveman (`/caveman off`) ก่อนเขียนทุกอย่างที่คนจะอ่าน
 - ทำให้ `scripts/install-plugins.sh` ตรงกับตาราง Community ใน README เสมอ
 - เปิด auto-update ของ marketplace `pskills` (`/plugin` → Marketplaces) เพราะ marketplace ที่ไม่ใช่ของ Anthropic ปิดไว้เป็นค่าเริ่มต้น
 - อ่าน `SKILL.md` ก่อนติดตั้ง skill โดยเฉพาะจาก repo community ที่มีคนใช้น้อย
