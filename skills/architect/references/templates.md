@@ -2,7 +2,7 @@
 
 Write headings and content in the user's language; keep technical terms in English. Drop any section that has nothing to say for this design instead of filling it with placeholders. Keep labels (`[verified: …]`, `[user]`, `[estimate]`, `[assumption]`, `[unverified]`) on load-bearing claims in the body.
 
-Size the doc to its reader. The summary must stand alone for an executive who reads nothing else; if executives are the main readers, it should fit on one page. Keep the main body under ~150 lines. Each headline number appears once in the summary and once in the body section that owns it; its arithmetic lives in the appendix. Don't restate it elsewhere.
+Size the doc to its reader. The summary must stand alone for an executive who reads nothing else; if executives are the main readers, it should fit on one page. Keep the main body under ~150 lines. Sections 2–4 hold only what the reader needs to judge the options; don't repeat the summary or the prompt back. Each headline number appears once in the summary and once in the body section that owns it; its arithmetic lives in the appendix. Don't restate it elsewhere.
 
 ## Design doc
 
@@ -71,7 +71,7 @@ Key flows: <the 1–3 critical paths, step by step>.
 ## 8. Cost and effort
 <Monthly run cost range by component and its dominant driver; delivery effort range with contingency, against team capacity (see estimation.md §8). Each total with its one-line formula and counts; longer arithmetic in the appendix.>
 - Biggest cost line: <item → cheaper way to meet the same need → what it gives up>
-- Unit economics (when money flows through the product): <per transaction at launch and at target: revenue − payment and payout fees − staff time; how headcount grows with volume>
+- Unit economics (when money flows through the product, see money.md): <per transaction at launch and at target; how headcount grows with volume>
 
 ## 9. Risks
 
@@ -83,13 +83,14 @@ Riskiest assumption: <which one>, test it by <cheapest experiment> before <which
 ## 10. Rollout or migration plan
 <Phases, each usable and reversible. For migrations: data movement (including existing records at cut-over), coexistence, rollback, cut-over, decommission.>
 
-## 11. Stages and open questions
-- Stage 1 (launch): <smallest version real users can rely on; when real users first use it (aim: weeks)>
-- By hand first: <component → who does it by hand, hours/week, trigger to automate>
+## 11. Phase plan and open questions
+- Phase now: <0 test the idea / 1 MVP to fit / 2 growth / 3 scale / 4 mature → the evidence for it>
+- First release: <smallest version real users can rely on; when real users first use it (aim: weeks); the week 1–2 test with real users or data>
+- By hand first: <component → who does it by hand, hours/week, volume that needs a hire, trigger to automate>
 - Learn: <3–5 product measures → how measured → decision each informs>
-- Never cut in Stage 1: <security, personal data and legal duties, money and fraud controls, the risk that could sink the business, one-way doors that apply here>
-- Stage 2+: <measured trigger from real use> → <what changes>
-- Prepared now: <cheap choices today that keep the next stage from being a rewrite>
+- Never cut: <security, personal data and legal duties, money and fraud controls, the risk that could sink the business, one-way doors that apply here>
+- Next phase (a few lines; detail on request): <measured trigger from real use> → <what changes>
+- Prepared now: <cheap choices today that keep the next phase from being a rewrite>
 - <question> — <who answers it / what to find out>
 
 Not checked: <at most five unverified items that would change the recommendation or a headline number>

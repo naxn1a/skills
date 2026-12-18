@@ -1,7 +1,7 @@
 {
   "name": "pskills",
   "license": "MIT",
-  "description": "Personal Claude Code skills. Includes scrutinize: an outsider-perspective end-to-end review of a plan, PR, or code change; meeting: 1:1 meetings that debate a topic to a decision and record only confirmed decisions; and architect: a senior Solutions Architect that designs systems with explicit trade-offs, estimates, and labeled assumptions.",
+  "description": "Personal Claude Code skills. Includes scrutinize: an outsider-perspective end-to-end review of a plan, PR, or code change; meeting: 1:1 meetings that debate a topic to a decision and record only confirmed decisions; and architect: a senior Solutions Architect that designs systems for the product's current phase with explicit trade-offs, estimates, and labeled assumptions.",
   "author": {
     "name": "naxn1a"
   },
